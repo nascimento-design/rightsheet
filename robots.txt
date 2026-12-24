@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /companion-files/
+
+Sitemap: https://nascimento-design.github.io/rightsheet/sitemap.xml

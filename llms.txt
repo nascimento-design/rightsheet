@@ -1,0 +1,24 @@
+# RightSheet
+
+> Practical Excel books in plain English, by Luiz Paulo Gonçalves do Nascimento (LPGN Books). Every book includes an editable companion workbook, with the download link inside the book near the end. All titles are free with Kindle Unlimited.
+
+## Books available on Amazon
+
+- [Excel with Copilot: Volume 1, First Steps with AI in Excel](https://www.amazon.com/dp/B0HXKFTMR3): US$ 6.99. First steps with Microsoft 365 Copilot in Excel, prompts for real tasks, exercises and companion workbook.
+- [Excel with Copilot: Volume 2, Data Analysis and Visualization with AI](https://www.amazon.com/dp/B0HXKF8ZG3): US$ 6.99. Data cleaning, analysis and visualization with Copilot, exercises and companion workbook.
+- [Professional Excel Dashboards: Learn to Turn Data into Visual Insights](https://www.amazon.com/dp/B0HMMNSPZF): US$ 4.99. Dashboard fundamentals, formulas, charts and ready templates.
+
+## Coming soon
+
+- Excel with Copilot: Volume 3, Prompt Engineering and Professional Mastery.
+- Inventory Control in Excel, with automatic low-stock alerts.
+- Sales Control in Excel, with targets, commissions and a sales dashboard.
+
+## About the author
+
+Luiz Paulo Gonçalves do Nascimento is a biologist who uses Excel in scientific research and professional work, and teaches digital tools. His books turn technical topics into clear, step-by-step guidance with exercises and editable workbooks.
+
+## Links
+
+- Site: https://nascimento-design.github.io/rightsheet/
+- Instagram: https://www.instagram.com/rightsheet.books/
