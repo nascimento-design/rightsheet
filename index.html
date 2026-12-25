@@ -50,7 +50,7 @@ section h2{font-size:44px;font-weight:900;color:var(--green);margin-bottom:10px}
 .books{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
 .book{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column}
 .book img{width:180px;margin:0 auto 18px;border-radius:6px;box-shadow:0 10px 26px #0003}
-.book h3{font-size:30px;color:var(--green)}
+.book h3{font-size:28px;white-space:nowrap;color:var(--green)}
 .book .sub{color:var(--mut);margin:4px 0 12px}
 .book ul{margin:0 0 18px 18px;color:#374151}
 .price{font-size:26px;font-weight:700;color:var(--green)}
@@ -80,10 +80,11 @@ footer a{color:var(--yellow);text-decoration:none}
 </script>
 </head>
 <body>
+<div style="background:#071f16;color:#cfe3d6;text-align:center;font-size:14px;padding:6px 12px">Practical Excel in plain English · Free with Kindle Unlimited</div>
 <header><div class="wrap nav">
 <img src="images/rightsheet-logo.jpg" alt="RightSheet logo">
 <div class="brand">Right<span>Sheet</span></div>
-<nav><a href="#books">Books</a><a href="#guide">Which book?</a><a href="#author">Author</a><a href="#faq">FAQ</a></nav>
+<nav><a href="#guide">Which book?</a><a href="#books">Books</a><a href="#author">Author</a><a href="#faq">FAQ</a><a href="#books" style="background:var(--yellow);color:var(--green2);padding:8px 16px;border-radius:8px">See the books</a></nav>
 </div></header>
 
 <div class="hero"><div class="wrap hero-grid">
@@ -91,7 +92,10 @@ footer a{color:var(--yellow);text-decoration:none}
 <h1>Use AI and dashboards to <em>work better in Excel</em></h1>
 <p>Practical Excel books in plain English, for students, professionals and small business owners. Clear step-by-step guidance, real exercises, and an editable companion workbook with every book.</p>
 <a class="btn" href="#books">See the books</a><a class="btn ghost" href="#guide">Which book should I choose?</a>
-<p style="font-size:15px;margin-top:18px">Free with Kindle Unlimited · Read a free sample on Amazon</p>
+<div style="display:flex;gap:14px;margin-top:26px;flex-wrap:wrap">
+<div style="border:1px solid #ffffff44;border-radius:12px;padding:12px 18px"><strong style="font-size:22px;color:var(--yellow)">3</strong> books on Amazon, 3 more coming</div>
+<div style="border:1px solid #ffffff44;border-radius:12px;padding:12px 18px"><strong style="font-size:22px;color:var(--yellow)">.xlsx</strong> editable workbook with every title</div>
+</div>
 </div>
 <div class="hero-covers">
 <img src="images/copilot-vol1.jpg" alt="Excel with Copilot, Volume 1 cover">
@@ -100,6 +104,9 @@ footer a{color:var(--yellow);text-decoration:none}
 </div>
 </div></div>
 
+<div style="background:#fff;border-bottom:1px solid var(--line)"><div class="wrap" style="display:flex;gap:26px;flex-wrap:wrap;padding:16px 20px;font-weight:700;color:var(--green)">
+<span>Step-by-step practical Excel</span><span>Plain English, no jargon</span><span>Editable workbooks included</span><span>On Amazon and Kindle Unlimited</span>
+</div></div>
 <section id="guide"><div class="wrap">
 <h2>Which book should you choose?</h2>
 <p class="lead">Start from the task that wastes most of your time.</p>
@@ -117,32 +124,26 @@ footer a{color:var(--yellow);text-decoration:none}
 
 <article class="book" id="book-copilot1">
 <img src="images/copilot-vol1.jpg" alt="Excel with Copilot, Volume 1 cover" loading="lazy">
-<h3>Excel with Copilot: Volume 1</h3>
+<p class="tag" style="align-self:flex-start;background:var(--yellow);color:var(--green2);font-size:13px;font-weight:700;padding:3px 12px;border-radius:999px;margin-bottom:10px">START HERE</p><h3>Excel with Copilot — Vol. 1</h3>
 <p class="sub">First Steps with AI in Excel</p>
 <ul><li>What Copilot can and cannot do in Excel</li><li>Prompts that solve real spreadsheet tasks</li><li>Exercises and an editable companion workbook</li></ul>
-<p class="price">US$ 6.99</p>
-<p class="ku">Free with Kindle Unlimited</p>
-<a class="btn amazon-link" data-book="copilot1" href="https://www.amazon.com/dp/B0HXKFTMR3" target="_blank" rel="noopener">View on Amazon</a>
+<p style="font-style:italic;color:var(--mut);margin-bottom:16px">Choose this if you are starting with AI in Excel.</p><a class="btn amazon-link" data-book="copilot1" href="https://www.amazon.com/dp/B0HXKFTMR3" target="_blank" rel="noopener">View on Amazon · US$ 6.99</a><p class="ku" style="text-align:center;margin-top:10px">Free with Kindle Unlimited · free sample on Amazon</p>
 </article>
 
 <article class="book" id="book-copilot2">
 <img src="images/copilot-vol2.jpg" alt="Excel with Copilot, Volume 2 cover" loading="lazy">
-<h3>Excel with Copilot: Volume 2</h3>
+<h3>Excel with Copilot — Vol. 2</h3>
 <p class="sub">Data Analysis and Visualization with AI</p>
 <ul><li>Clean and organize messy data with Copilot</li><li>Analysis, charts and visual storytelling</li><li>Exercises and an editable companion workbook</li></ul>
-<p class="price">US$ 6.99</p>
-<p class="ku">Free with Kindle Unlimited</p>
-<a class="btn amazon-link" data-book="copilot2" href="https://www.amazon.com/dp/B0HXKF8ZG3" target="_blank" rel="noopener">View on Amazon</a>
+<p style="font-style:italic;color:var(--mut);margin-bottom:16px">Choose this if you analyze and present data every week.</p><a class="btn amazon-link" data-book="copilot2" href="https://www.amazon.com/dp/B0HXKF8ZG3" target="_blank" rel="noopener">View on Amazon · US$ 6.99</a><p class="ku" style="text-align:center;margin-top:10px">Free with Kindle Unlimited · free sample on Amazon</p>
 </article>
 
 <article class="book" id="book-dashboards">
 <img src="images/dashboards.jpg" alt="Professional Excel Dashboards cover" loading="lazy">
-<h3>Professional Excel Dashboards</h3>
+<p class="tag" style="align-self:flex-start;background:var(--yellow);color:var(--green2);font-size:13px;font-weight:700;padding:3px 12px;border-radius:999px;margin-bottom:10px">ALSO IN DEMAND</p><h3>Professional Excel Dashboards</h3>
 <p class="sub">Learn to Turn Data into Visual Insights</p>
 <ul><li>Dashboard fundamentals that actually matter</li><li>Formulas, charts and layout step by step</li><li>Ready dashboard templates in the companion workbook</li></ul>
-<p class="price">US$ 4.99</p>
-<p class="ku">Free with Kindle Unlimited</p>
-<a class="btn amazon-link" data-book="dashboards" href="https://www.amazon.com/dp/B0HMMNSPZF" target="_blank" rel="noopener">View on Amazon</a>
+<p style="font-style:italic;color:var(--mut);margin-bottom:16px">Choose this if your reports need to look professional.</p><a class="btn amazon-link" data-book="dashboards" href="https://www.amazon.com/dp/B0HMMNSPZF" target="_blank" rel="noopener">View on Amazon · US$ 4.99</a><p class="ku" style="text-align:center;margin-top:10px">Free with Kindle Unlimited · free sample on Amazon</p>
 </article>
 
 </div>
@@ -152,7 +153,7 @@ footer a{color:var(--yellow);text-decoration:none}
 <div class="books">
 <article class="book soon"><span class="tag">Coming soon</span>
 <img src="images/copilot-vol3.jpg" alt="Excel with Copilot, Volume 3 cover" loading="lazy">
-<h3>Excel with Copilot: Volume 3</h3>
+<h3>Excel with Copilot — Vol. 3</h3>
 <p class="sub">Prompt Engineering and Professional Mastery</p>
 <p>Smart automation, advanced analysis and prompt engineering to turn spreadsheets into intelligent productivity assistants.</p>
 </article>
@@ -179,7 +180,12 @@ footer a{color:var(--yellow);text-decoration:none}
 <h3 style="font-size:34px;color:var(--green);margin-bottom:12px">Luiz Paulo Gonçalves do Nascimento</h3>
 <p>Luiz is a biologist and the author of practical books on Excel, dashboards, automation, and artificial intelligence at work. He uses spreadsheets in scientific research and in his professional routine, and teaches digital tools to students and professionals.</p>
 <p>His books turn technical topics into clear, step-by-step guidance, with exercises and an editable companion workbook, so readers can apply each technique to real data instead of just reading about it.</p>
-<p>RightSheet is the English home of his Excel catalog, published by LPGN Books.</p>
+<p>RightSheet is the English home of his Excel catalog, published by LPGN Books. No miracle promises and no complicated language: practical Excel, one problem at a time.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-top:18px">
+<div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px"><strong style="color:var(--green)">Step by step</strong><p style="font-size:15px">Each technique in order, with exercises.</p></div>
+<div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px"><strong style="color:var(--green)">Plain English</strong><p style="font-size:15px">Clear language, no unnecessary jargon.</p></div>
+<div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px"><strong style="color:var(--green)">Real use</strong><p style="font-size:15px">Workbooks you adapt to your own data.</p></div>
+</div>
 </div></div></div></section>
 
 <section id="faq" class="faq" style="background:#fff"><div class="wrap">
@@ -190,17 +196,22 @@ footer a{color:var(--yellow);text-decoration:none}
 <details><summary>Do I need Microsoft 365 Copilot for the Copilot books?</summary><p>Yes. The Excel with Copilot volumes use Microsoft 365 Copilot inside Excel, which is a paid Microsoft add-on. The dashboards, inventory and sales books work with regular Excel.</p></details>
 <details><summary>Which volume should I read first?</summary><p>Volume 1 for first steps and everyday prompts, Volume 2 for analysis and visualization, and Volume 3, coming soon, for prompt engineering and professional workflows. Each volume also works on its own.</p></details>
 <details><summary>Can I read a sample before buying?</summary><p>Yes. Every book page on Amazon offers a free sample, so you can check the style and level before deciding.</p></details>
-<details><summary>How do I contact RightSheet?</summary><p>Use the discreet contact link in the footer, or message @rightsheet.books on Instagram.</p></details>
+<details><summary>How do I contact RightSheet?</summary><p>Message @rightsheet.books on Instagram.</p></details>
 </div></section>
 
+<section style="background:var(--green2);color:#fff;text-align:center"><div class="wrap">
+<h2 style="color:#fff">Start with what helps you most</h2>
+<p class="lead" style="color:#dbe7df;margin:0 auto 26px">Copilot Vol. 1 for AI in Excel, Dashboards for professional reports. Free with Kindle Unlimited.</p>
+<a class="btn" href="#book-copilot1">See Copilot Vol. 1</a><a class="btn ghost" href="#books">Browse all books</a>
+</div></section>
 <footer><div class="wrap">
 <div class="cols">
 <div><div class="brand">Right<span style="color:var(--yellow)">Sheet</span></div>
 <p>Practical Excel books with ready-to-use workbooks.</p></div>
 <div><p><a href="https://www.instagram.com/rightsheet.books/" target="_blank" rel="noopener">Instagram</a></p>
-<p><a href="https://www.facebook.com/rightsheet.books" target="_blank" rel="noopener">Facebook</a></p></div>
-<div><p><a href="privacy.html">Privacy</a></p>
-<p><a href="mailto:rightsheet.books@gmail.com">Contact us</a></p></div>
+<p><a href="https://www.facebook.com/profile.php?id=61592328905672" target="_blank" rel="noopener">Facebook</a></p></div>
+<div><p><a href="privacy.html">Privacy</a></p><p><a href="#" id="cookie-prefs">Cookie preferences</a></p>
+</div>
 </div>
 <p class="small">© 2026 RightSheet · LPGN Books. Amazon and Kindle Unlimited are trademarks of Amazon.com, Inc. Prices shown in US dollars and may vary by country.</p>
 </div></footer>
@@ -234,6 +245,7 @@ document.getElementById('cookie-decline').onclick=function(){
   localStorage.setItem('rs-cookie-consent','declined');
   document.getElementById('cookie-bar').style.display='none';
 };
+document.getElementById('cookie-prefs').onclick=function(e){e.preventDefault();document.getElementById('cookie-bar').style.display='block';};
 // Track Amazon clicks by book, keeping the campaign that brought the visitor.
 document.querySelectorAll('.amazon-link').forEach(function(a){
   a.addEventListener('click',function(){
