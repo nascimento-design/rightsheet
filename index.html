@@ -117,6 +117,39 @@ footer a{color:var(--yellow);text-decoration:none}
 <a href="#coming-soon"><h3>“I run a small business”</h3><p>Inventory Control and Sales Control in Excel are on the way, with ready workbooks.</p></a>
 </div></div></section>
 
+<section id="free"><div class="wrap">
+<h2>Free workbooks to get started</h2>
+<p class="lead">Try the method before you buy the book. Leave your e-mail and the download link arrives in your inbox.</p>
+<div class="books">
+<article class="book">
+<h3>15 free Copilot prompts for Excel</h3>
+<p>Ready-made prompts you can copy, adapt and use today, with practice data included.</p>
+<button class="btn" data-open-form="form-prompts" style="border:0;cursor:pointer;font:inherit">Send me the prompts</button>
+</article>
+<article class="book">
+<h3>Free sales dashboard template</h3>
+<p>A ready sales dashboard with KPIs and charts. Paste your data and see the month at a glance.</p>
+<button class="btn" data-open-form="form-dashboard" style="border:0;cursor:pointer;font:inherit">Send me the template</button>
+</article>
+</div></div></section>
+
+<div id="form-modal" role="dialog" aria-modal="true" style="display:none;position:fixed;inset:0;background:rgba(4,30,18,.72);z-index:60;align-items:center;justify-content:center;padding:20px">
+<div style="background:#fff;border-radius:16px;max-width:480px;width:100%;padding:28px;position:relative;max-height:90vh;overflow:auto">
+<button id="form-close" aria-label="Close" style="position:absolute;top:10px;right:14px;border:0;background:none;font-size:26px;cursor:pointer;color:var(--green)">&times;</button>
+<div id="form-prompts" class="ml-form" style="display:none"><div class="ml-embedded" data-form="BKt22I"></div></div>
+<div id="form-dashboard" class="ml-form" style="display:none"><div class="ml-embedded" data-form="4ygrO7"></div></div>
+</div></div>
+<script>
+(function(){var m=document.getElementById('form-modal');
+document.querySelectorAll('[data-open-form]').forEach(function(b){b.addEventListener('click',function(){
+document.querySelectorAll('.ml-form').forEach(function(f){f.style.display='none'});
+document.getElementById(b.getAttribute('data-open-form')).style.display='block';
+m.style.display='flex';});});
+function close(){m.style.display='none'}
+document.getElementById('form-close').addEventListener('click',close);
+m.addEventListener('click',function(e){if(e.target===m)close()});})();
+</script>
+
 <section id="books" style="background:#fff"><div class="wrap">
 <h2>Choose your e-book</h2>
 <p class="lead">Every title includes an editable companion workbook, with the download link inside the book, near the end. Prices in US dollars on Amazon.com.</p>
@@ -125,7 +158,7 @@ footer a{color:var(--yellow);text-decoration:none}
 <article class="book" id="book-copilot1">
 <img src="images/copilot-vol1.jpg" alt="Excel with Copilot, Volume 1 cover" loading="lazy">
 <p class="tag" style="align-self:flex-start;background:var(--yellow);color:var(--green2);font-size:13px;font-weight:700;padding:3px 12px;border-radius:999px;margin-bottom:10px">START HERE</p><h3>Excel with Copilot — Vol. 1</h3>
-<p class="sub">First Steps with AI in Excel</p>
+<p class="sub">How to Use Copilot in Excel</p>
 <ul><li>What Copilot can and cannot do in Excel</li><li>Prompts that solve real spreadsheet tasks</li><li>Exercises and an editable companion workbook</li></ul>
 <p style="font-style:italic;color:var(--mut);margin-bottom:16px">Choose this if you are starting with AI in Excel.</p><a class="btn amazon-link" data-book="copilot1" href="https://www.amazon.com/dp/B0HXKFTMR3" target="_blank" rel="noopener">View on Amazon · US$ 6.99</a><p class="ku" style="text-align:center;margin-top:10px">Free with Kindle Unlimited · free sample on Amazon</p>
 </article>
@@ -133,7 +166,7 @@ footer a{color:var(--yellow);text-decoration:none}
 <article class="book" id="book-copilot2">
 <img src="images/copilot-vol2.jpg" alt="Excel with Copilot, Volume 2 cover" loading="lazy">
 <h3>Excel with Copilot — Vol. 2</h3>
-<p class="sub">Data Analysis and Visualization with AI</p>
+<p class="sub">Copilot in Excel for Data Analysis</p>
 <ul><li>Clean and organize messy data with Copilot</li><li>Analysis, charts and visual storytelling</li><li>Exercises and an editable companion workbook</li></ul>
 <p style="font-style:italic;color:var(--mut);margin-bottom:16px">Choose this if you analyze and present data every week.</p><a class="btn amazon-link" data-book="copilot2" href="https://www.amazon.com/dp/B0HXKF8ZG3" target="_blank" rel="noopener">View on Amazon · US$ 6.99</a><p class="ku" style="text-align:center;margin-top:10px">Free with Kindle Unlimited · free sample on Amazon</p>
 </article>
@@ -141,7 +174,7 @@ footer a{color:var(--yellow);text-decoration:none}
 <article class="book" id="book-dashboards">
 <img src="images/dashboards.jpg" alt="Professional Excel Dashboards cover" loading="lazy">
 <p class="tag" style="align-self:flex-start;background:var(--yellow);color:var(--green2);font-size:13px;font-weight:700;padding:3px 12px;border-radius:999px;margin-bottom:10px">ALSO IN DEMAND</p><h3>Professional Excel Dashboards</h3>
-<p class="sub">Learn to Turn Data into Visual Insights</p>
+<p class="sub">Build Excel Dashboard Templates</p>
 <ul><li>Dashboard fundamentals that actually matter</li><li>Formulas, charts and layout step by step</li><li>Ready dashboard templates in the companion workbook</li></ul>
 <p style="font-style:italic;color:var(--mut);margin-bottom:16px">Choose this if your reports need to look professional.</p><a class="btn amazon-link" data-book="dashboards" href="https://www.amazon.com/dp/B0HMMNSPZF" target="_blank" rel="noopener">View on Amazon · US$ 4.99</a><p class="ku" style="text-align:center;margin-top:10px">Free with Kindle Unlimited · free sample on Amazon</p>
 </article>
@@ -154,7 +187,7 @@ footer a{color:var(--yellow);text-decoration:none}
 <article class="book soon"><span class="tag">Coming soon</span>
 <img src="images/copilot-vol3.jpg" alt="Excel with Copilot, Volume 3 cover" loading="lazy">
 <h3>Excel with Copilot — Vol. 3</h3>
-<p class="sub">Prompt Engineering and Professional Mastery</p>
+<p class="sub">Advanced Copilot in Excel</p>
 <p>Smart automation, advanced analysis and prompt engineering to turn spreadsheets into intelligent productivity assistants.</p>
 </article>
 <article class="book soon"><span class="tag">Coming soon</span>
@@ -252,6 +285,11 @@ document.querySelectorAll('.amazon-link').forEach(function(a){
     if(window.gtag){gtag('event','click_amazon',{book:a.dataset.book});}
   });
 });
+</script>
+<script>
+(function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[]).push(arguments);},l=d.createElement(e),l.async=1,l.src=u,n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+(window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+ml('account', '2887556');
 </script>
 </body>
 </html>
