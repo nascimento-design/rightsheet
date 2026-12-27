@@ -4,15 +4,21 @@
 
 ## Books available on Amazon
 
-- [Excel with Copilot: Volume 1, First Steps with AI in Excel](https://www.amazon.com/dp/B0HXKFTMR3): US$ 6.99. First steps with Microsoft 365 Copilot in Excel, prompts for real tasks, exercises and companion workbook.
-- [Excel with Copilot: Volume 2, Data Analysis and Visualization with AI](https://www.amazon.com/dp/B0HXKF8ZG3): US$ 6.99. Data cleaning, analysis and visualization with Copilot, exercises and companion workbook.
-- [Professional Excel Dashboards: Learn to Turn Data into Visual Insights](https://www.amazon.com/dp/B0HMMNSPZF): US$ 4.99. Dashboard fundamentals, formulas, charts and ready templates.
+- [Excel with Copilot Volume 1: How to Use Copilot in Excel](https://www.amazon.com/dp/B0HXKFTMR3): US$ 6.99. First steps with Microsoft 365 Copilot in Excel, prompts for real tasks, exercises and companion workbook.
+- [Excel with Copilot Volume 2: Copilot in Excel for Data Analysis](https://www.amazon.com/dp/B0HXKF8ZG3): US$ 6.99. Data cleaning, analysis and visualization with Copilot, exercises and companion workbook.
+- [Excel with Copilot Volume 3: Advanced Copilot in Excel](https://www.amazon.com/dp/B0HXY176F9): US$ 6.99. Prompt engineering, automation and professional workflows with Copilot.
+- [Professional Excel Dashboards: Build Excel Dashboard Templates](https://www.amazon.com/dp/B0HMMNSPZF): US$ 4.99. Dashboard fundamentals, formulas, charts and ready templates for sales, finance, inventory and marketing.
+- [Inventory Control in Excel: Complete Spreadsheet with Automatic Alerts](https://www.amazon.com/dp/B0HXYMM4WV): US$ 4.99. Product register, stock in and out tracking, automatic low-stock alerts and reports.
 
 ## Coming soon
 
-- Excel with Copilot: Volume 3, Prompt Engineering and Professional Mastery.
-- Inventory Control in Excel, with automatic low-stock alerts.
 - Sales Control in Excel, with targets, commissions and a sales dashboard.
+- Personal Finance Control in Excel, with budget planning and debt control.
+- Excel for Beginners, first steps with guided exercises.
+
+## Free workbooks
+
+- 15 free Copilot prompts for Excel and a free sales dashboard template, delivered by e-mail from the site.
 
 ## About the author
 
