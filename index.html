@@ -37,8 +37,8 @@ header{background:var(--green2);color:#fff;position:sticky;top:0;z-index:50}
 .btn:hover{filter:brightness(1.06)}
 .btn.ghost{background:transparent;color:#fff;border:2px solid #ffffff66;margin-left:10px}
 .hero-covers{display:flex;gap:14px;justify-content:center}
-.hero-covers img{width:31%;border-radius:8px;box-shadow:0 18px 40px #0008}
-.hero-covers img:nth-child(2){transform:translateY(16px)}
+.hero-covers a{width:31%;display:block}.hero-covers img{width:100%;border-radius:8px;box-shadow:0 18px 40px #0008}
+.hero-covers a:nth-child(2){transform:translateY(16px)}.hero-covers a:nth-child(5){transform:translateY(16px)}
 section{padding:64px 0}
 section h2{font-size:44px;font-weight:900;color:var(--green);margin-bottom:10px}
 .lead{color:var(--mut);font-size:18px;max-width:44em;margin-bottom:34px}
@@ -98,10 +98,12 @@ footer a{color:var(--yellow);text-decoration:none}
 <div style="border:1px solid #ffffff44;border-radius:12px;padding:12px 18px"><strong style="font-size:22px;color:var(--yellow)">.xlsx</strong> editable workbook with every title</div>
 </div>
 </div>
-<div class="hero-covers">
-<img src="images/copilot-vol1.jpg" alt="Excel with Copilot, Volume 1 cover">
-<img src="images/dashboards.jpg" alt="Professional Excel Dashboards cover">
-<img src="images/copilot-vol2.jpg" alt="Excel with Copilot, Volume 2 cover">
+<div class="hero-covers" style="flex-wrap:wrap">
+<a href="#book-copilot1" title="Excel with Copilot — Vol. 1"><img src="images/copilot-vol1.jpg" alt="Excel with Copilot, Volume 1 cover"></a>
+<a href="#book-copilot2" title="Excel with Copilot — Vol. 2"><img src="images/copilot-vol2.jpg" alt="Excel with Copilot, Volume 2 cover"></a>
+<a href="#book-copilot3" title="Excel with Copilot — Vol. 3"><img src="images/copilot-vol3.jpg" alt="Excel with Copilot, Volume 3 cover"></a>
+<a href="#book-dashboards" title="Professional Excel Dashboards"><img src="images/dashboards.jpg" alt="Professional Excel Dashboards cover"></a>
+<a href="#book-inventory" title="Inventory Control in Excel"><img src="images/inventory.jpg" alt="Inventory Control in Excel cover"></a>
 </div>
 </div></div>
 
