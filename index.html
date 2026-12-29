@@ -317,7 +317,7 @@ document.getElementById('cookie-prefs').onclick=function(e){e.preventDefault();d
 // Track Amazon clicks by book, keeping the campaign that brought the visitor.
 document.querySelectorAll('.amazon-link').forEach(function(a){
   a.addEventListener('click',function(){
-    if(window.gtag){gtag('event','click_amazon',{book:a.dataset.book});}
+    if(window.gtag){gtag('event','click_amazon',{book:a.dataset.book,link_url:a.href,link_text:a.textContent.trim()});}
   });
 });
 </script>
